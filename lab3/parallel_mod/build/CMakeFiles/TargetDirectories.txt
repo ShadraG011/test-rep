@@ -1,0 +1,3 @@
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab3/parallel_mod/build/CMakeFiles/vector_mod.dir
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab3/parallel_mod/build/CMakeFiles/edit_cache.dir
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab3/parallel_mod/build/CMakeFiles/rebuild_cache.dir

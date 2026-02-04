@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\dft_benchmark.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\dft_benchmark.dir/objects.a @CMakeFiles\dft_benchmark.dir\objects1.rsp
+C:\msys64\mingw64\bin\c++.exe -O3 -DNDEBUG -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles\dft_benchmark.dir/objects.a -Wl,--no-whole-archive -o bin\dft_benchmark.exe -Wl,--out-implib,libdft_benchmark.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\dft_benchmark.dir\linkLibs.rsp

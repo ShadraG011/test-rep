@@ -1,0 +1,4 @@
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab4/build/CMakeFiles/dft_benchmark.dir
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab4/build/CMakeFiles/run.dir
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab4/build/CMakeFiles/edit_cache.dir
+C:/Users/vgard/Desktop/ParallelDataProcessing/labs/lab4/build/CMakeFiles/rebuild_cache.dir

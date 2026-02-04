@@ -1,0 +1,8 @@
+lab1: g++ -std=c++17 -fopenmp -O3 -o lab1 lab1.cpp
+lab2: g++ -std=c++17 -fopenmp -mavx2 -O3 -o lab2 lab2.cpp
+lab3: g++ -std=c++17 -O3 -pthread -o vector_mod vector_mod.cpp
+lab4: g++ -std=c++17 -fopenmp -O3 -o lab4 lab4.cpp
+
+mkdir build && cd build
+cmake .. -G "MinGW Makefiles" 
+cmake --build . --config Release  
